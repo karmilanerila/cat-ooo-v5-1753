@@ -4,7 +4,7 @@
 The cat has been impersonating its vacationing owner by text to the
 neighbor, securing a daily 6:20 dinner in a blue bowl. The auto-reply
 confesses the scheme and lands on the owner's uselessness by contrast:
-she brings dinner, he brings nothing until Thursday.
+she brings dinner, he brings nothing until Thursday. One line, 170 chars.
 """
 import os
 
